@@ -6,6 +6,12 @@ Designed with a modular Python architecture, typed configuration dataclasses, te
 
 ---
 
+## Demo
+
+![Hand Sign AI Real-Time Demo](assets/demo.png)
+
+---
+
 ## Key Features
 
 - **Translation- & Scale-Invariant Features** — Shifts the 21 3D MediaPipe landmarks relative to the wrist (`landmark[0]`) and scales by max-absolute coordinate magnitude into a 63-dimensional vector in `[-1, 1]`.
@@ -47,6 +53,8 @@ MediaPipe Hands ──► 21 × (x, y, z) Landmarks
 
 ```text
 hand-sign-ai/
+├── assets/
+│   └── demo.png          # Real-time inference preview screenshot
 ├── hand_sign_ai/
 │   ├── __init__.py       # Public package exports
 │   ├── __main__.py       # `python -m hand_sign_ai` entrypoint
